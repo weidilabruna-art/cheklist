@@ -768,8 +768,8 @@ O Checklist do Produto Digital é para você!</p>				</div>
 		<style id="rubens-bio-css">
 			.rb-section {
 				width: 100%;
-				background-color: #172638;
-				padding: 64px 20px;
+				background-color: #FFFFFF;
+				padding: 48px 20px;
 				box-sizing: border-box;
 				font-family: "Poppins", Sans-serif;
 			}
@@ -777,29 +777,16 @@ O Checklist do Produto Digital é para você!</p>				</div>
 				max-width: 1040px;
 				margin: 0 auto;
 				background: #172638;
-				border: 1px solid rgba(255, 255, 255, 0.18);
-				box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
 				border-radius: 16px;
 				padding: 48px 44px;
 				display: grid;
-				grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-				gap: 44px;
+				grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+				gap: 40px;
 				align-items: center;
 				box-sizing: border-box;
 			}
-			.rb-left {
-				display: flex;
-				flex-direction: column;
-				align-items: center;
-				text-align: center;
-			}
-			.rb-avatar {
-				width: 210px;
-				max-width: 100%;
-				height: auto;
-				display: block;
-				margin: 0 auto 20px;
-				border-radius: 50%;
+			.rb-text {
+				text-align: left;
 			}
 			.rb-left-kicker {
 				font-family: "Poppins", Sans-serif;
@@ -812,11 +799,11 @@ O Checklist do Produto Digital é para você!</p>				</div>
 			}
 			.rb-left-title {
 				font-family: "Poppins", Sans-serif;
-				font-size: 28px;
+				font-size: 32px;
 				font-weight: 700;
 				line-height: 1.25em;
 				color: #FFFFFF;
-				margin: 0;
+				margin: 0 0 22px;
 			}
 			.rb-right {
 				font-family: "Poppins", Sans-serif;
@@ -831,37 +818,51 @@ O Checklist do Produto Digital é para você!</p>				</div>
 			.rb-right p:last-child {
 				margin-bottom: 0;
 			}
+			.rb-photo {
+				display: flex;
+				justify-content: center;
+				align-items: center;
+			}
+			.rb-avatar {
+				width: 260px;
+				max-width: 100%;
+				height: auto;
+				display: block;
+				border-radius: 50%;
+			}
 			@media (max-width: 767px) {
 				.rb-section {
-					padding: 40px 16px;
+					padding: 32px 16px;
 				}
 				.rb-card {
 					grid-template-columns: 1fr;
 					padding: 32px 22px;
-					gap: 24px;
-				}
-				.rb-avatar {
-					width: 170px;
+					gap: 28px;
 				}
 				.rb-left-title {
-					font-size: 24px;
+					font-size: 26px;
 				}
 				.rb-right {
 					font-size: 15px;
+				}
+				.rb-avatar {
+					width: 210px;
 				}
 			}
 		</style>
 		<div class="rb-section">
 			<div class="rb-card">
-				<div class="rb-left">
-					<img class="rb-avatar" src="images/rubens-godoy.png" alt="Rubens Godoy" loading="lazy" decoding="async">
+				<div class="rb-text">
 					<p class="rb-left-kicker">RUBENS GODOY</p>
 					<h2 class="rb-left-title">Criador do Checklist do Produto Digital</h2>
+					<div class="rb-right">
+						<p>Rubens Godoy é fundador do Grupo Virtus e sócio em mais de 6 empresas, especialista em desenvolvimento humano há mais de 18 anos.</p>
+						<p>Já faturou mais de R$ 500 milhões vendendo o seu conhecimento na internet e ajudando outros empresários e profissionais liberais a fazerem o mesmo.</p>
+						<p>Ele empacotou no Checklist do Produto Digital a esteira de produtos que fez ele se tornar um dos maiores nomes do digital.</p>
+					</div>
 				</div>
-				<div class="rb-right">
-					<p>Rubens Godoy é fundador do Grupo Virtus e sócio em mais de 6 empresas, especialista em desenvolvimento humano há mais de 18 anos.</p>
-					<p>Já faturou mais de R$ 500 milhões vendendo o seu conhecimento na internet e ajudando outros empresários e profissionais liberais a fazerem o mesmo.</p>
-					<p>Ele empacotou no Checklist do Produto Digital a esteira de produtos que fez ele se tornar um dos maiores nomes do digital.</p>
+				<div class="rb-photo">
+					<img class="rb-avatar" src="images/rubens-godoy.png" alt="Rubens Godoy" loading="lazy" decoding="async">
 				</div>
 			</div>
 		</div>
